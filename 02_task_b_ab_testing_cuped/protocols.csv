@@ -1,0 +1,5 @@
+experiment_id,theta,x_center,sigma_adj,planned_effect,business_floor,complaint_limit_pp
+exp_01,0.29777,161.127137,165.419988,12,5,0.7
+exp_02,0.29777,161.127137,165.419988,11,4,0.8
+exp_03,0.29777,161.127137,165.419988,15,6,0.9
+exp_04,0.29777,161.127137,165.419988,14,5,0.6

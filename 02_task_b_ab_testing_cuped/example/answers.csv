@@ -1,0 +1,2 @@
+experiment_id,n_total_plan,effect,ci_low,ci_high,complaint_upper_pp,launch
+demo_01,16000,23.9365344399,9.4687156999,38.4043531798,1.0879922459,0

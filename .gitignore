@@ -1,0 +1,13 @@
+# Тяжёлые датасеты и локальные окружения
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+train.csv
+test.csv
+*.npz
+*.parquet
+catboost_info/

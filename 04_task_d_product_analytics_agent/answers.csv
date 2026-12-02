@@ -1,0 +1,6 @@
+case_id,start_week,drop_pct,affected_region,affected_user_segment,affected_channel,mechanism,linked_event_code,conclusion_status,next_action
+case_01,2026-09-07,-5.4,all,new,performance,traffic,perf_budget_policy,hypothesis,review_marketing
+case_02,2026-09-14,-5.7,Kazan,returning,all,conversion,checkout_v3,hypothesis,investigate_or_rollback_rollout
+case_03,2026-09-21,-8.2,Yekaterinburg,all,all,data_quality,late_partition,fact,fix_data_pipeline
+case_04,2026-08-17,-25.3,all,all,all,seasonality,summer_calendar_window,fact,account_for_seasonality
+case_05,2026-09-14,-3.6,Novosibirsk,all,organic,traffic,multiple,insufficient_data,run_isolation_test
